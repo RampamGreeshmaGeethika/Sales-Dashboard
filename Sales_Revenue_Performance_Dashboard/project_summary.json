@@ -1,0 +1,30 @@
+{
+  "project_path": "C:\\Users\\Greeshma\\Documents\\Power Bi Project\\Sales_Revenue_Performance_Dashboard",
+  "dataset_rows": {
+    "fact_sales": 5936,
+    "returns": 315,
+    "dim_products": 12,
+    "dim_customers": 250,
+    "dim_regions": 4,
+    "dim_calendar": 731,
+    "sales_targets": 24
+  },
+  "metrics": {
+    "total_revenue": 8184386.43,
+    "total_profit": 3091178.43,
+    "total_cost": 5093208.0,
+    "total_orders": 5936,
+    "total_returns": 155310.94,
+    "avg_order_value": 1378.77,
+    "profit_margin": 0.3777,
+    "return_rate": 0.019,
+    "best_month": [
+      "2025-11",
+      454017.93
+    ],
+    "worst_month": [
+      "2024-02",
+      265553.3799999999
+    ]
+  }
+}

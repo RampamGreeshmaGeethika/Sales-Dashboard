@@ -1,0 +1,59 @@
+Total Revenue = SUM(FactSales[Revenue])
+
+Total Cost = SUM(FactSales[Cost])
+
+Total Profit = SUM(FactSales[Profit])
+
+Total Orders = DISTINCTCOUNT(FactSales[OrderID])
+
+Total Quantity = SUM(FactSales[Quantity])
+
+Average Order Value = DIVIDE([Total Revenue], [Total Orders], 0)
+
+Profit Margin % = DIVIDE([Total Profit], [Total Revenue], 0)
+
+Returned Amount = SUM(Returns[ReturnAmount])
+
+Return Rate % = DIVIDE([Returned Amount], [Total Revenue], 0)
+
+Revenue Target = SUM(SalesTargets[RevenueTarget])
+
+Profit Target = SUM(SalesTargets[ProfitTarget])
+
+Orders Target = SUM(SalesTargets[OrdersTarget])
+
+Revenue Variance = [Total Revenue] - [Revenue Target]
+
+Revenue Variance % = DIVIDE([Revenue Variance], [Revenue Target], 0)
+
+Profit Variance = [Total Profit] - [Profit Target]
+
+YoY Revenue =
+CALCULATE(
+    [Total Revenue],
+    SAMEPERIODLASTYEAR('Calendar'[Date])
+)
+
+YoY Revenue Growth % =
+DIVIDE([Total Revenue] - [YoY Revenue], [YoY Revenue], 0)
+
+MTD Revenue =
+TOTALMTD([Total Revenue], 'Calendar'[Date])
+
+YTD Revenue =
+TOTALYTD([Total Revenue], 'Calendar'[Date])
+
+Top Category by Revenue =
+VAR TopCategory =
+    TOPN(
+        1,
+        SUMMARIZE(
+            DimProducts,
+            DimProducts[Category],
+            "CategoryRevenue",
+            [Total Revenue]
+        ),
+        [CategoryRevenue], DESC
+    )
+RETURN
+    CONCATENATEX(TopCategory, DimProducts[Category], ", ")

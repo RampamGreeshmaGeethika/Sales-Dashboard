@@ -1,0 +1,13 @@
+ProductID,ProductName,Category,UnitCost,UnitPrice
+P001,Laptop Pro 14,Electronics,980,1499
+P002,Laptop Air 13,Electronics,760,1199
+P003,4K Monitor 27,Electronics,180,329
+P004,Wireless Keyboard,Accessories,22,59
+P005,Wireless Mouse,Accessories,12,39
+P006,Noise-Cancel Headset,Accessories,66,129
+P007,Office Chair Elite,Furniture,140,249
+P008,Standing Desk Plus,Furniture,260,499
+P009,Storage Cabinet,Furniture,110,219
+P010,Printer Laser X,Office Equipment,130,279
+P011,Projector Beam 4,Office Equipment,310,649
+P012,Conference Cam,Office Equipment,84,189

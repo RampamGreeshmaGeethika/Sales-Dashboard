@@ -1,0 +1,7 @@
+FromTable,FromColumn,ToTable,ToColumn,Cardinality,FilterDirection
+FactSales,OrderDate,Calendar,Date,Many-to-One,Single
+FactSales,ProductID,DimProducts,ProductID,Many-to-One,Single
+FactSales,CustomerID,DimCustomers,CustomerID,Many-to-One,Single
+FactSales,RegionID,DimRegions,RegionID,Many-to-One,Single
+Returns,OrderID,FactSales,OrderID,Many-to-One,Single
+SalesTargets,YearMonth,Calendar,YearMonth,Many-to-One,Single

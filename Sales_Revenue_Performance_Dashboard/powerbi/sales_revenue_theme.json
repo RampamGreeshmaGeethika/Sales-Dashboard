@@ -1,0 +1,57 @@
+{
+  "name": "Sales Dashboard Light",
+
+  "dataColors": [
+    "#5B7DB1",
+    "#8FA9D8",
+    "#F4B183",
+    "#A9D18E",
+    "#FFD966",
+    "#C9C9C9"
+  ],
+
+  "background": "#D9E7F5",
+  "foreground": "#0F172A",
+  "tableAccent": "#5B7DB1",
+
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#EEF4FB"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+
+        "title": [
+          {
+            "show": true,
+            "fontSize": 14,
+            "fontFamily": "Segoe UI Semibold",
+            "color": {
+              "solid": {
+                "color": "#1E3A5F"
+              }
+            }
+          }
+        ],
+
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#AFC6DF"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

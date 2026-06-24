@@ -1,0 +1,11 @@
+1. Open Power BI Desktop and choose Get Data > Text/CSV.
+2. Load these tables: fact_sales.csv, dim_products.csv, dim_customers.csv, dim_regions.csv, dim_calendar.csv, returns.csv, sales_targets.csv.
+3. In Power Query:
+   - Set OrderDate, ReturnDate, and Date columns to Date.
+   - Set Quantity to Whole Number.
+   - Set Revenue, Cost, Profit, UnitPrice, ReturnAmount, RevenueTarget, ProfitTarget to Decimal Number.
+   - Confirm DiscountPct, Profit Margin, and rate measures remain decimal values.
+4. Close & Apply.
+5. In Model view, create the relationships listed in powerbi/relationships.csv.
+6. Mark dim_calendar as the Date table using the Date column.
+7. Create the DAX measures from powerbi/recommended_dax_measures.txt.
